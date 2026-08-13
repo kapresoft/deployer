@@ -1,7 +1,7 @@
 # GIVEN: DEPLOYER_HOME from deployer-profile-helper.sh
 
 alias w-helpme=_w_helpme
-alias w-deployer-default="w-deployer --config ./dev/deployer-config.lua"
+alias w-deployer-default="w-deployer --config ./dev/deployer-config.lua -v"
 alias w-deployer-watch="w-deployer --config ./dev/deployer-config.lua -qw"
 
 w-deployer() { INVOKED_AS=$funcstack[1] $DEPLOYER_HOME/bin/deployer.lua "$@"; }
