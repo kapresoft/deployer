@@ -35,3 +35,6 @@ _SV/
 # Optional: test or scratch files
 test/
 *.bak
+*.toml
+
+# need a final newline
