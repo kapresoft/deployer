@@ -302,7 +302,7 @@ function o:run(arg)
 
     local src = ("%s/."):format(addOn.name)
     if addOn.name == '.' then src = "." end
-    local dest = ("%s/%s/."):format(deployDir, deployAs)
+    local dest = ("%s/%s"):format(deployDir, deployAs)
 
     self:rsync(opts, src, dest, shortArgs, rsyncFlags, deployDir, deployment)
   end)
